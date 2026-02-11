@@ -1,12 +1,12 @@
-# 2026 Countdown (Hanoi / Bangkok)
+# 2027 Countdown (Hanoi / Bangkok)
 
-A stunning, atmospheric, and real-time countdown to the year 2026, synchronized to the Indochina Time (ICT) zone (Hanoi/Bangkok). This project blends high-end typography, particle physics simulations, and generative AI to create a unique "New Year" anticipation experience.
+A stunning, atmospheric, and real-time countdown to the year 2027, synchronized to the Indochina Time (ICT) zone (Hanoi/Bangkok). This project blends high-end typography, particle physics simulations, and generative AI to create a unique "New Year" anticipation experience.
 
 ![Project Preview](https://raw.githubusercontent.com/itzL0g4n/demo-countdown/refs/heads/main/demo.gif)
 
 ## ✨ Features
 
-- **Precision Timing:** Counts down to **January 1, 2026 00:00:00 (GMT+7)**.
+- **Precision Timing:** Counts down to **January 1, 2027 00:00:00 (GMT+7)**.
 - **Interactive Particle Physics:** A custom HTML5 Canvas background engine featuring thousands of particles that react to mouse movement, time flow, and "breathing" wave patterns.
 - **AI Oracle:** Integrated with **Google Gemini API** to generate unique predictions, fortunes, and resolutions for the future.
 - **Responsive Design:**
@@ -88,8 +88,8 @@ A stunning, atmospheric, and real-time countdown to the year 2026, synchronized 
 Navigate to `utils/timeUtils.ts` and modify `TARGET_DATE`. 
 Currently set to:
 ```typescript
-// December 31, 2025 at 17:00:00 UTC = January 1, 2026 at 00:00:00 GMT+7
-const TARGET_DATE = new Date(Date.UTC(2025, 11, 31, 17, 0, 0)).getTime();
+// December 31, 2026 at 17:00:00 UTC = January 1, 2027 at 00:00:00 GMT+7
+const TARGET_DATE = new Date(Date.UTC(2026, 11, 31, 17, 0, 0)).getTime();
 ```
 
 ### Changing AI Prompts
